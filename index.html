@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Basic and premium responsive photography hero sections recreated with HTML CSS and JavaScript.">
+<title>Hero Section UI Upgrade</title><link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<main class="page">
+  <header class="page-heading">
+    <h1>HERO SECTION UI UPGRADE</h1>
+    <p>HTML | CSS | JS</p>
+  </header>
+
+  <section class="demo">
+    <h2>BASIC HERO SECTION</h2>
+    <div class="basic-site">
+      <nav class="basic-nav" aria-label="Basic site navigation">
+        <a class="basic-brand" href="#basic">Lens<span>Craft</span></a>
+        <div class="basic-links">
+          <a class="active" href="#basic">Home</a><a href="#about">About</a><a href="#gallery">Gallery</a><a href="#services">Services</a><a href="#contact">Contact</a>
+        </div>
+        <button class="mobile-nav-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+      </nav>
+      <div class="basic-hero" id="basic">
+        <div class="basic-overlay">
+          <span class="eyebrow">CAPTURING LIFE'S BEST MOMENTS</span>
+          <h3>Photography for<br>a Better Tomorrow</h3>
+          <p>Explore the world through my lens. From breathtaking landscapes to real emotions, every frame tells a story.</p>
+          <a class="basic-cta" href="#gallery">View Gallery <span>›</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="demo premium-demo">
+    <h2>PREMIUM HERO SECTION</h2>
+    <div class="premium-site" id="premium">
+      <nav class="premium-nav" aria-label="Premium site navigation">
+        <a class="premium-brand" href="#premium">Lens<span>Craft</span></a>
+        <div class="premium-links">
+          <a class="selected" href="#premium">Home</a><a href="#about">About</a><a href="#gallery">Gallery</a><a href="#services">Services</a><a href="#blog">Blog</a><a href="#contact">Contact</a>
+        </div>
+        <button class="search-button" aria-label="Search"><svg viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.2"/><path d="m15.5 15.5 4 4"/></svg></button>
+        <a class="book-button" href="#contact">Book a Shoot <span>→</span></a>
+        <button class="premium-mobile-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+      </nav>
+      <div class="premium-hero">
+        <div class="premium-copy">
+          <div class="premium-eyebrow"><span></span> CAPTURING LIFE'S BEST MOMENTS</div>
+          <h3>Photography for a<br><em>Better Tomorrow</em></h3>
+          <p>Explore the world through my lens. From breathtaking landscapes to real emotions, every frame tells a story.</p>
+          <div class="premium-actions">
+            <a class="gallery-button" href="#gallery">View Gallery <b>→</b></a>
+            <button class="reel-button" type="button" data-reel><span>▶</span> Watch Reel</button>
+          </div>
+          <div class="stats">
+            <div><strong>500+</strong><small>Happy Clients</small></div>
+            <div><strong>1.2k+</strong><small>Photos Captured</small></div>
+            <div><strong>5+</strong><small>Years Experience</small></div>
+          </div>
+          <div class="scroll-cue"><span>↓</span> SCROLL DOWN</div>
+        </div>
+        <div class="premium-visual" aria-label="Photography camera on a rocky landscape">
+          <div class="visual-glow"></div>
+          <div class="camera-image"></div>
+          <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+          <span class="orbit-dot dot-a"></span><span class="orbit-dot dot-b"></span><span class="orbit-dot dot-c"></span>
+          <div class="visual-note"><span></span> The world looks better<br>through your lens.</div>
+        </div>
+        <div class="side-index">01 / 04 &nbsp; PHOTOGRAPHY PORTFOLIO</div>
+      </div>
+      <div class="thumb-rail" aria-label="Choose hero image">
+        <button class="thumb active" type="button" data-scene="0" aria-label="Scene 1"><span class="thumb-img scene-one"></span></button>
+        <button class="thumb" type="button" data-scene="1" aria-label="Scene 2"><span class="thumb-img scene-two"></span></button>
+        <button class="thumb" type="button" data-scene="2" aria-label="Scene 3"><span class="thumb-img scene-three"></span></button>
+      </div>
+      <div class="premium-footer"><span>01 / 04</span><span class="footer-line"></span><span>SCROLL TO EXPLORE</span></div>
+    </div>
+  </section>
+
+  <section class="code-panels" aria-label="HTML CSS and JavaScript code preview">
+    <article class="code-panel html-panel">
+      <header><span class="dots"><i></i><i></i><i></i></span><b>HTML</b></header>
+      <pre><code>&lt;section class="premium-hero"&gt;
+  &lt;div class="premium-content"&gt;
+    &lt;span class="eyebrow"&gt;
+      CAPTURING LIFE'S BEST MOMENTS
+    &lt;/span&gt;
+    &lt;h1&gt;Photography for a
+      &lt;em&gt;Better Tomorrow&lt;/em&gt;
+    &lt;/h1&gt;
+    &lt;p&gt;Explore the world through my lens...&lt;/p&gt;
+    &lt;a class="gallery-button" href="#gallery"&gt;
+      View Gallery →
+    &lt;/a&gt;
+  &lt;/div&gt;
+  &lt;div class="premium-visual"&gt;
+    &lt;div class="premium-camera"&gt;&lt;/div&gt;
+  &lt;/div&gt;
+&lt;/section&gt;</code></pre>
+      <header class="js-header"><span class="dots"><i></i><i></i><i></i></span><b>JavaScript</b></header>
+      <pre><code>premiumHero.addEventListener("mousemove", (e) =&gt; {
+  const x = e.clientX / innerWidth - .5;
+  const y = e.clientY / innerHeight - .5;
+  premiumCamera.style.transform =
+    `translate(${x * 26}px, ${y * 18}px)`;
+});</code></pre>
+    </article>
+    <article class="code-panel css-panel">
+      <header><span class="dots"><i></i><i></i><i></i></span><b>CSS</b></header>
+      <pre><code>.premium-visual {
+  position: absolute;
+  right: 0;
+  bottom: -10px;
+  width: 70%;
+  height: 90%;
+  will-change: transform;
+  transition: transform .25s ease-out;
+}
+.premium-camera {
+  width: 100%;
+  height: 100%;
+  background: url("assets/camera-hero.jpg")
+    center / cover no-repeat;
+}
+.premium-thumb {
+  border: 1px solid transparent;
+  border-radius: 8px;
+  opacity: .58;
+  transition: all .3s ease;
+}
+.premium-thumb:hover {
+  opacity: 1;
+  border-color: #62d6c2;
+}</code></pre>
+    </article>
+  </section>
+  <footer>FOLLOW FOR MORE UI INSPIRATION</footer>
+</main>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="js/app.js"></script>
+</body>
+</html>
